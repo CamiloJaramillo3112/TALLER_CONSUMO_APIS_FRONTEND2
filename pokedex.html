@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pokedex</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<header><h1>⚡ Pokédex</h1></header>
+
+<form id="pokemonForm" class="search">
+<input id="pokemonName" placeholder="Buscar pokemon">
+<button>Buscar</button>
+</form>
+
+<div id="pokemonCard" class="center"></div>
+
+<script type="module">
+import { initPokedex } from "./js/pokedex/pokemonController.js";
+initPokedex();
+</script>
+
+</body>
+</html>

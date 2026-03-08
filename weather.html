@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Clima</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<header><h1>🌤 App del Clima</h1></header>
+
+<form id="weatherForm" class="search">
+<input id="city" placeholder="Buscar ciudad">
+<button>Buscar</button>
+</form>
+
+<div id="result" class="center"></div>
+
+<script type="module">
+import { initWeather } from "./js/weather/weatherController.js";
+initWeather();
+</script>
+
+</body>
+</html>
